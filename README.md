@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Emma Folarin 👋
 
-<!--
-**emmafolarin06-maker/emmafolarin06-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer building towards AI/ML engineering. Python is my main language.
 
-Here are some ideas to get you started:
+## What I'm working on
+- 🎓 **TeachLink**: a tutoring marketplace and learning platform I'm building with a team of three developers (Django backend, Next.js frontend)
+- 📄 **PDF Notes Q&A**: a web app where you upload your notes and ask questions about them, built from scratch with Python, Flask and Gemini embeddings
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Learning
+- Python OOP, then machine learning and AI engineering
+
+## Tech
+Python · Django · Flask · Next.js · Git/GitHub
+
+## Find me
+- X: [@emmafolarin_](https://x.com/emmafolarin_)
