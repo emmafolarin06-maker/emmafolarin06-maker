@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+views&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=emmafolarin06-maker&label=Profile+views&style=flat-square" alt="Profile views" />
 </p>
 
 ---
@@ -45,13 +45,13 @@
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=emmafolarin06-maker&show_icons=true&theme=tokyonight" alt="GitHub stats" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emmafolarin06-maker&layout=compact&theme=tokyonight" alt="Top languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight" alt="Streak" />
+  <img src="https://streak-stats.demolab.com?user=emmafolarin06-maker&theme=tokyonight" alt="Streak" />
 </p>
 
 ---
