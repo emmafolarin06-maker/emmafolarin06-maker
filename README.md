@@ -50,4 +50,4 @@
 
 ---
 
-🌱 *"quietly compounding - code by code.*
+🌱 *"quietly compounding - code by code."*
