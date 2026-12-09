@@ -45,15 +45,9 @@
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=emmafolarin06-maker&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emmafolarin06-maker&layout=compact&theme=tokyonight" alt="Top languages" />
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=emmafolarin06-maker&theme=tokyonight" alt="Streak" />
 </p>
 
 ---
 
-🧠 *"Stay curious. Keep building. Never stop learning."*
+🌱 *"quietly compounding - code by code.*
